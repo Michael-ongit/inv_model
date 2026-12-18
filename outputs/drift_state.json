@@ -1,0 +1,18 @@
+{
+  "feature_streaks": {
+    "invoice_type": 0,
+    "industry": 0,
+    "region": 0,
+    "credit_rating": 0,
+    "amount_usd": 0,
+    "payment_terms_days": 0,
+    "dispute_flag": 0,
+    "month_end": 0,
+    "customer_tenure_years": 1,
+    "prior_invoice_count": 1,
+    "prior_late_rate": 1,
+    "prior_avg_days_late": 1
+  },
+  "last_checked_utc": "2026-12-18T09:26:09.599863+00:00",
+  "reference_sha256": "91e8bad4bd57187ef04f6ac89f96f847ced376f3b46be6fff1710d35985a9798"
+}

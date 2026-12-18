@@ -1,0 +1,4 @@
+rank,risk_level,invoice_id,observed_late_30,calibrated_probability,top_contributors
+1,highest,INV007819,1,0.5987249539139999,dispute_flag (+1.924); credit_rating_D (+0.777); prior_late_rate (+0.575); region_LATAM (+0.328); credit_rating_A (+0.243)
+2,middle,INV019516,0,0.03814937047016247,credit_rating_A (+0.243); credit_rating_B (-0.106); industry_Manufacturing (+0.075); credit_rating_D (-0.061); credit_rating_C (-0.060)
+3,lowest,INV003610,0,0.013695077923085287,credit_rating_A (-0.614); prior_late_rate (-0.275); credit_rating_B (+0.088); prior_invoice_count (-0.086); credit_rating_D (-0.061)

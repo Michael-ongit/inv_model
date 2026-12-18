@@ -1,0 +1,7 @@
+column,reason
+payment_date,Known only after invoice creation; also determines whether the outcome is observed.
+days_past_due_at_payment,Calculated after payment and nearly encodes late_30 directly.
+late_30,Supervised target; never an input feature.
+customer_id,Join key only; excluded to avoid memorizing customer identity.
+invoice_id,Record identifier only; excluded from features.
+due_date,Used to define lateness; invoice terms and due-date timing are represented with creation-time terms/month features.

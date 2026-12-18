@@ -1,0 +1,2 @@
+model,pr_auc,roc_auc,precision_top20,recall_top20,overdue_amount_top20_usd,overdue_amount_total_usd,overdue_amount_capture_pct,evaluation_rows_settled,survival_train_rows_including_censored,train_events,train_censored,survival_test_rows_including_censored
+Cox survival (censored time-to-payment),0.2931349293022087,0.688671271312324,0.2923076923076923,0.4245810055865922,621372.17716,1403424.74442,0.4427541837427111,1296,20801,19314,1487,2014

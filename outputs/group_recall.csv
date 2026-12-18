@@ -1,0 +1,12 @@
+group,n,late_count,recall_top20_within_group,attribute,flag
+APAC,284,31,0.4838709677419355,region,
+EMEA,345,50,0.44,region,
+LATAM,110,30,0.4,region,
+Missing,87,11,0.6363636363636364,region,
+North America,470,57,0.42105263157894735,region,
+Energy,200,20,0.55,industry,
+Healthcare,199,23,0.6086956521739131,industry,
+Logistics,207,27,0.37037037037037035,industry,
+Manufacturing,255,33,0.3939393939393939,industry,
+Retail,177,29,0.4482758620689655,industry,
+Technology,258,47,0.425531914893617,industry,

@@ -1,0 +1,7 @@
+{
+  "snapshot_date": "2026-10-31",
+  "selected_model": "Logistic Regression",
+  "model_file": "logistic_regression.joblib",
+  "scored_open_invoices": 731,
+  "data_dir": "C:\\Michael\\Projects\\genpact\\inv_model\\inv_model"
+}

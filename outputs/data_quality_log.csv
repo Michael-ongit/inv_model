@@ -1,0 +1,10 @@
+issue,rows_affected,action,why
+Non-canonical currency spelling,243,Strip whitespace and uppercase currency codes,Equivalent USD spellings need one canonical code for conversion.
+Non-canonical region casing,11,Standardize North America casing,Consistent labels prevent a duplicate category.
+Duplicate invoice_id rows,360,Keep first row after currency normalization,Invoice identifiers are the business key; duplicate copies would overweight records.
+Missing or unsupported currency,477,Keep rows; set normalized amount missing for imputation and exclude from amount-value totals,No defensible FX assumption exists for unknown currencies.
+Non-positive amounts / credit notes,720,Exclude from collector ranking and amount-capture evaluation; preserve in the audit table,Credit notes and zero balances are not chaseable receivables.
+Missing customer region,40,Retain as missing category for pipeline imputation,The source does not support reliable inference of region.
+Missing customer credit rating,35,Retain as missing category for pipeline imputation; baseline does not assume risk,Avoid inventing a credit rating.
+Open invoices at snapshot,763,Exclude from supervised labels; retain separately for scoring only when open and chaseable,Their eventual payment outcomes are censored/unknown at the snapshot.
+Negative days past due values,4106,Keep as valid early-payment outcomes; target is based on dated payment and due date,"Negative means early payment, not invalid data."

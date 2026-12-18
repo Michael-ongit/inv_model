@@ -1,0 +1,6 @@
+feature,mean_abs_shap
+credit_rating_A,0.34856600734017995
+prior_late_rate,0.1434111605429903
+dispute_flag,0.11542533418637156
+credit_rating_D,0.1133747762815199
+credit_rating_C,0.09702134507217529

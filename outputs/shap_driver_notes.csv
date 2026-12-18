@@ -1,0 +1,6 @@
+feature,note
+credit_rating_A,"This feature's mean absolute SHAP contribution was 0.349; when this encoded category was present, its average contribution was -0.614 and pushed risk downward. SHAP describes model attribution, not cause."
+prior_late_rate,"This feature's mean absolute SHAP contribution was 0.143; in the highest quartile of values, its average contribution was +0.253 and pushed risk upward. SHAP describes model attribution, not cause."
+dispute_flag,"This feature's mean absolute SHAP contribution was 0.115; when the binary feature was 1, its average contribution was +1.924 and pushed risk upward. SHAP describes model attribution, not cause."
+credit_rating_D,"This feature's mean absolute SHAP contribution was 0.113; when this encoded category was present, its average contribution was +0.777 and pushed risk upward. SHAP describes model attribution, not cause."
+credit_rating_C,"This feature's mean absolute SHAP contribution was 0.097; when this encoded category was present, its average contribution was +0.254 and pushed risk upward. SHAP describes model attribution, not cause."
