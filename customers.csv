@@ -1,0 +1,601 @@
+customer_id,industry,region,credit_rating,payment_terms_days,customer_since
+C0000,Manufacturing,APAC,B,45,2021-07-02
+C0001,Technology,NORTH AMERICA,B,60,2022-02-27
+C0002,Logistics,EMEA,,30,2018-04-18
+C0003,Healthcare,,B,30,2016-04-02
+C0004,Healthcare,APAC,D,60,2017-11-04
+C0005,Energy,,C,45,2022-09-25
+C0006,Manufacturing,NORTH AMERICA,B,45,2023-09-08
+C0007,Technology,EMEA,A,30,2023-12-24
+C0008,Retail,North America,B,30,2017-03-03
+C0009,Manufacturing,North America,B,45,2020-10-23
+C0010,Logistics,EMEA,C,30,2016-06-12
+C0011,Energy,EMEA,C,30,2021-10-22
+C0012,Technology,North America,D,45,2018-12-26
+C0013,Technology,North America,D,45,2021-11-02
+C0014,Technology,North America,D,60,2021-07-25
+C0015,Technology,NORTH AMERICA,D,30,2024-07-06
+C0016,Logistics,North America,A,30,2019-09-07
+C0017,Manufacturing,EMEA,A,60,2018-04-10
+C0018,Energy,NORTH AMERICA,B,30,2020-01-18
+C0019,Healthcare,LATAM,B,30,2016-07-23
+C0020,Logistics,LATAM,A,30,2016-01-27
+C0021,Healthcare,EMEA,C,45,2019-12-23
+C0022,Retail,North America,B,60,2022-11-28
+C0023,Energy,EMEA,B,45,2020-02-10
+C0024,Technology,APAC,A,45,2022-06-29
+C0025,Logistics,EMEA,B,30,2016-09-14
+C0026,Healthcare,APAC,A,30,2019-04-22
+C0027,Technology,EMEA,C,30,2020-11-15
+C0028,Logistics,EMEA,B,30,2018-05-01
+C0029,Healthcare,,C,30,2015-02-19
+C0030,Healthcare,APAC,B,30,2015-09-15
+C0031,Retail,,B,30,2023-11-21
+C0032,Manufacturing,EMEA,B,45,2020-10-18
+C0033,Logistics,APAC,C,45,2017-07-15
+C0034,Energy,North America,C,30,2017-06-24
+C0035,Manufacturing,EMEA,,30,2015-05-19
+C0036,Energy,North America,D,45,2024-01-20
+C0037,Technology,APAC,A,45,2016-01-14
+C0038,Retail,North America,C,60,2022-04-12
+C0039,Logistics,LATAM,A,30,2017-04-20
+C0040,Manufacturing,North America,B,60,2018-03-20
+C0041,Technology,LATAM,C,30,2017-08-16
+C0042,Technology,APAC,A,30,2022-11-25
+C0043,Healthcare,EMEA,B,30,2015-04-25
+C0044,Manufacturing,APAC,B,30,2018-05-18
+C0045,Energy,APAC,A,30,2017-09-04
+C0046,Healthcare,LATAM,C,30,2017-08-13
+C0047,Energy,North America,C,45,2016-11-06
+C0048,Technology,,C,30,2023-09-29
+C0049,Technology,North America,B,30,2018-08-18
+C0050,Technology,EMEA,B,30,2019-01-03
+C0051,Retail,North America,A,30,2018-09-10
+C0052,Healthcare,EMEA,,30,2024-05-23
+C0053,Healthcare,,A,30,2018-04-01
+C0054,Healthcare,EMEA,D,30,2018-04-10
+C0055,Manufacturing,EMEA,C,45,2018-02-21
+C0056,Logistics,APAC,C,60,2018-02-18
+C0057,Manufacturing,APAC,B,30,2015-11-11
+C0058,Technology,EMEA,,45,2020-10-15
+C0059,Technology,EMEA,B,60,2015-03-30
+C0060,Energy,LATAM,B,60,2017-03-01
+C0061,Technology,North America,B,45,2016-12-08
+C0062,Healthcare,North America,A,60,2017-10-17
+C0063,Energy,,,60,2022-04-02
+C0064,Healthcare,EMEA,D,45,2020-09-29
+C0065,Retail,EMEA,B,30,2024-06-29
+C0066,Energy,APAC,D,30,2018-05-14
+C0067,Healthcare,EMEA,A,30,2023-11-24
+C0068,Manufacturing,North America,B,30,2015-06-07
+C0069,Healthcare,APAC,A,30,2019-10-31
+C0070,Technology,APAC,B,30,2022-08-27
+C0071,Retail,North America,A,45,2020-02-05
+C0072,Healthcare,North America,A,45,2023-12-11
+C0073,Manufacturing,,D,60,2018-01-06
+C0074,Technology,,B,30,2015-04-27
+C0075,Healthcare,North America,,30,2022-06-01
+C0076,Retail,LATAM,B,45,2015-08-27
+C0077,Retail,EMEA,,60,2022-04-30
+C0078,Logistics,North America,B,60,2022-01-10
+C0079,Technology,APAC,A,60,2023-02-02
+C0080,Energy,EMEA,D,60,2019-08-04
+C0081,Healthcare,LATAM,C,30,2023-08-01
+C0082,Manufacturing,,C,30,2016-08-17
+C0083,Technology,EMEA,B,30,2019-03-01
+C0084,Logistics,North America,A,45,2016-03-02
+C0085,Technology,LATAM,D,60,2022-05-08
+C0086,Manufacturing,APAC,B,30,2021-11-04
+C0087,Retail,,A,45,2022-09-23
+C0088,Technology,North America,B,30,2022-04-29
+C0089,Technology,APAC,C,30,2017-12-15
+C0090,Healthcare,EMEA,B,30,2015-08-27
+C0091,Technology,North America,C,30,2023-11-27
+C0092,Energy,EMEA,C,60,2019-09-21
+C0093,Healthcare,EMEA,A,30,2015-11-27
+C0094,Energy,North America,D,60,2023-11-19
+C0095,Retail,EMEA,B,45,2024-07-11
+C0096,Retail,APAC,,30,2019-04-09
+C0097,Technology,North America,A,30,2022-05-19
+C0098,Logistics,EMEA,D,60,2015-05-08
+C0099,Manufacturing,EMEA,B,30,2015-11-23
+C0100,Technology,North America,A,60,2017-08-25
+C0101,Retail,LATAM,B,30,2021-04-15
+C0102,Technology,APAC,A,45,2016-04-11
+C0103,Manufacturing,North America,A,60,2015-04-30
+C0104,Technology,LATAM,B,30,2021-05-29
+C0105,Technology,APAC,B,30,2022-05-19
+C0106,Technology,NORTH AMERICA,D,60,2022-01-31
+C0107,Logistics,APAC,B,30,2022-08-29
+C0108,Healthcare,North America,C,30,2022-09-10
+C0109,Technology,LATAM,B,30,2020-10-09
+C0110,Retail,EMEA,C,30,2019-12-23
+C0111,Technology,EMEA,B,45,2023-03-19
+C0112,Logistics,North America,B,45,2018-05-03
+C0113,Healthcare,APAC,D,30,2015-12-09
+C0114,Logistics,North America,B,60,2022-03-16
+C0115,Logistics,North America,A,30,2017-08-23
+C0116,Manufacturing,North America,C,30,2024-05-18
+C0117,Manufacturing,APAC,C,45,2018-12-20
+C0118,Retail,North America,A,60,2023-03-01
+C0119,Manufacturing,LATAM,B,30,2015-05-29
+C0120,Healthcare,EMEA,C,30,2021-04-26
+C0121,Technology,North America,C,45,2019-04-18
+C0122,Logistics,North America,D,60,2019-06-08
+C0123,Healthcare,North America,B,30,2017-07-17
+C0124,Energy,EMEA,C,30,2024-04-22
+C0125,Logistics,APAC,B,45,2018-10-06
+C0126,Manufacturing,North America,D,30,2023-02-24
+C0127,Technology,APAC,B,30,2019-01-27
+C0128,Logistics,NORTH AMERICA,C,30,2015-06-18
+C0129,Logistics,APAC,B,30,2023-06-05
+C0130,Logistics,LATAM,B,30,2016-10-09
+C0131,Logistics,APAC,C,60,2017-08-04
+C0132,Manufacturing,EMEA,B,45,2023-04-02
+C0133,Logistics,APAC,D,45,2023-07-26
+C0134,Technology,North America,B,60,2023-10-14
+C0135,Retail,North America,B,30,2019-01-30
+C0136,Logistics,North America,B,30,2022-04-03
+C0137,Manufacturing,EMEA,B,60,2018-02-21
+C0138,Healthcare,APAC,B,30,2022-02-04
+C0139,Healthcare,EMEA,A,45,2019-10-25
+C0140,Energy,APAC,A,45,2015-07-01
+C0141,Retail,North America,C,30,2019-01-02
+C0142,Retail,APAC,C,30,2019-06-26
+C0143,Healthcare,North America,C,30,2017-06-19
+C0144,Energy,North America,A,30,2018-08-03
+C0145,Energy,APAC,B,30,2019-10-26
+C0146,Manufacturing,LATAM,A,30,2015-06-23
+C0147,Retail,EMEA,C,45,2016-06-15
+C0148,Technology,North America,C,60,2022-05-07
+C0149,Manufacturing,EMEA,A,60,2018-05-16
+C0150,Energy,North America,C,30,2020-10-30
+C0151,Retail,APAC,A,30,2020-06-03
+C0152,Energy,APAC,B,30,2020-04-13
+C0153,Retail,North America,A,30,2018-12-17
+C0154,Healthcare,North America,B,60,2019-08-19
+C0155,Logistics,North America,C,30,2022-11-23
+C0156,Manufacturing,LATAM,D,30,2024-03-31
+C0157,Logistics,EMEA,A,60,2017-06-17
+C0158,Logistics,APAC,B,30,2021-06-01
+C0159,Technology,EMEA,C,30,2024-04-17
+C0160,Energy,EMEA,,30,2015-01-27
+C0161,Logistics,North America,B,45,2022-07-09
+C0162,Healthcare,LATAM,B,45,2019-10-05
+C0163,Healthcare,North America,B,30,2024-04-09
+C0164,Healthcare,,B,60,2020-07-16
+C0165,Technology,EMEA,D,60,2023-01-12
+C0166,Retail,EMEA,B,60,2016-08-04
+C0167,Retail,LATAM,C,30,2016-05-12
+C0168,Healthcare,North America,A,30,2023-11-18
+C0169,Manufacturing,EMEA,B,60,2020-01-17
+C0170,Manufacturing,EMEA,,30,2020-05-08
+C0171,Manufacturing,EMEA,B,45,2016-08-17
+C0172,Technology,North America,B,45,2017-03-04
+C0173,Technology,North America,D,30,2022-11-03
+C0174,Technology,North America,C,45,2017-11-27
+C0175,Healthcare,NORTH AMERICA,B,60,2020-08-06
+C0176,Technology,EMEA,B,45,2018-01-12
+C0177,Manufacturing,EMEA,B,30,2017-07-11
+C0178,Energy,EMEA,B,60,2016-08-04
+C0179,Logistics,EMEA,B,45,2023-11-28
+C0180,Energy,EMEA,A,45,2024-01-04
+C0181,Manufacturing,North America,D,60,2016-02-08
+C0182,Healthcare,EMEA,D,45,2018-05-21
+C0183,Technology,North America,C,30,2020-05-27
+C0184,Healthcare,North America,D,30,2018-09-03
+C0185,Healthcare,EMEA,C,30,2021-11-28
+C0186,Manufacturing,,C,45,2017-06-29
+C0187,Healthcare,North America,C,45,2015-07-25
+C0188,Retail,EMEA,B,45,2018-03-25
+C0189,Retail,EMEA,B,30,2020-09-23
+C0190,Technology,APAC,A,45,2016-09-24
+C0191,Logistics,EMEA,B,60,2022-10-26
+C0192,Logistics,EMEA,B,30,2015-02-12
+C0193,Healthcare,North America,B,45,2015-08-25
+C0194,Energy,,B,45,2019-11-16
+C0195,Manufacturing,EMEA,B,45,2019-11-28
+C0196,Healthcare,EMEA,A,30,2017-10-29
+C0197,Manufacturing,EMEA,C,45,2017-06-23
+C0198,Healthcare,North America,C,60,2015-09-02
+C0199,Energy,EMEA,A,45,2021-05-09
+C0200,Healthcare,APAC,A,60,2018-08-19
+C0201,Energy,,B,60,2016-02-20
+C0202,Healthcare,,C,30,2018-10-31
+C0203,Technology,EMEA,C,45,2023-12-24
+C0204,Healthcare,EMEA,A,30,2017-07-03
+C0205,Retail,APAC,C,60,2023-07-29
+C0206,Technology,North America,A,30,2017-06-24
+C0207,Energy,APAC,B,30,2016-10-12
+C0208,Retail,EMEA,D,60,2017-07-01
+C0209,Technology,North America,A,30,2018-02-05
+C0210,Retail,North America,A,45,2016-02-27
+C0211,Technology,APAC,B,30,2020-08-18
+C0212,Technology,North America,B,60,2018-03-13
+C0213,Healthcare,North America,D,60,2021-11-18
+C0214,Technology,North America,D,30,2019-09-15
+C0215,Retail,North America,A,45,2019-03-30
+C0216,Manufacturing,North America,A,30,2019-07-07
+C0217,Manufacturing,APAC,C,45,2016-07-01
+C0218,Healthcare,North America,B,45,2021-10-31
+C0219,Energy,APAC,C,60,2015-12-31
+C0220,Manufacturing,APAC,C,30,2021-11-30
+C0221,Healthcare,North America,,30,2024-07-31
+C0222,Technology,North America,C,45,2022-04-27
+C0223,Retail,EMEA,A,45,2019-05-13
+C0224,Technology,North America,B,30,2018-01-05
+C0225,Retail,North America,B,30,2023-05-12
+C0226,Technology,LATAM,B,30,2017-06-19
+C0227,Logistics,LATAM,C,60,2019-08-16
+C0228,Logistics,APAC,C,30,2022-05-22
+C0229,Retail,North America,D,30,2023-11-03
+C0230,Healthcare,EMEA,D,60,2023-10-29
+C0231,Energy,APAC,B,30,2015-11-04
+C0232,Manufacturing,North America,A,45,2023-08-10
+C0233,Technology,EMEA,C,30,2016-02-04
+C0234,Healthcare,North America,D,60,2020-08-07
+C0235,Technology,North America,,45,2023-11-28
+C0236,Logistics,EMEA,B,60,2021-04-10
+C0237,Healthcare,North America,,30,2024-01-30
+C0238,Retail,North America,,45,2018-04-20
+C0239,Logistics,APAC,C,45,2018-01-06
+C0240,Manufacturing,,B,30,2018-02-15
+C0241,Logistics,EMEA,C,30,2018-05-28
+C0242,Manufacturing,APAC,C,30,2021-07-17
+C0243,Logistics,,C,60,2019-05-03
+C0244,Logistics,North America,B,45,2022-01-25
+C0245,Manufacturing,EMEA,,45,2018-12-27
+C0246,Technology,North America,C,45,2017-12-13
+C0247,Healthcare,North America,C,45,2016-10-27
+C0248,Technology,,,30,2020-04-12
+C0249,Manufacturing,EMEA,C,30,2023-08-11
+C0250,Retail,EMEA,A,45,2023-03-26
+C0251,Healthcare,North America,C,30,2017-06-05
+C0252,Retail,North America,A,60,2019-07-30
+C0253,Retail,LATAM,A,60,2021-10-04
+C0254,Logistics,North America,B,30,2020-11-13
+C0255,Manufacturing,North America,A,45,2015-08-24
+C0256,Technology,North America,A,30,2020-08-30
+C0257,Manufacturing,EMEA,A,60,2015-05-16
+C0258,Retail,EMEA,B,60,2016-02-12
+C0259,Logistics,EMEA,C,60,2021-04-07
+C0260,Technology,North America,A,30,2015-12-25
+C0261,Retail,North America,C,30,2018-04-01
+C0262,Retail,,C,30,2020-08-21
+C0263,Energy,EMEA,A,30,2021-04-13
+C0264,Energy,EMEA,A,30,2019-04-10
+C0265,Logistics,EMEA,C,30,2015-11-26
+C0266,Healthcare,APAC,C,60,2022-08-28
+C0267,Healthcare,North America,,30,2024-02-07
+C0268,Logistics,North America,C,30,2023-07-08
+C0269,Logistics,EMEA,A,60,2022-03-04
+C0270,Retail,NORTH AMERICA,B,45,2018-11-08
+C0271,Manufacturing,,,45,2023-05-25
+C0272,Manufacturing,EMEA,B,45,2019-09-05
+C0273,Energy,APAC,C,60,2016-04-22
+C0274,Healthcare,APAC,B,45,2023-02-24
+C0275,Healthcare,,C,45,2018-01-25
+C0276,Healthcare,LATAM,B,45,2023-12-30
+C0277,Technology,EMEA,,30,2018-07-13
+C0278,Manufacturing,APAC,A,30,2023-05-01
+C0279,Manufacturing,North America,A,30,2020-02-24
+C0280,Retail,EMEA,C,30,2019-06-24
+C0281,Healthcare,EMEA,A,45,2017-11-05
+C0282,Technology,North America,A,30,2023-01-03
+C0283,Healthcare,North America,A,30,2015-08-01
+C0284,Healthcare,LATAM,A,30,2019-06-30
+C0285,Energy,EMEA,C,60,2018-07-15
+C0286,Manufacturing,North America,B,30,2020-03-16
+C0287,Logistics,North America,D,45,2017-06-09
+C0288,Logistics,North America,A,60,2021-05-15
+C0289,Healthcare,,C,30,2018-09-12
+C0290,Technology,LATAM,B,45,2016-10-20
+C0291,Retail,EMEA,B,30,2016-11-20
+C0292,Energy,NORTH AMERICA,C,30,2021-09-03
+C0293,Retail,EMEA,D,45,2017-07-05
+C0294,Logistics,North America,C,60,2017-12-11
+C0295,Logistics,North America,A,30,2021-01-03
+C0296,Energy,APAC,A,45,2018-02-28
+C0297,Healthcare,EMEA,C,30,2018-09-20
+C0298,Retail,,B,45,2017-05-05
+C0299,Manufacturing,EMEA,C,45,2018-04-23
+C0300,Healthcare,EMEA,B,45,2021-08-21
+C0301,Technology,APAC,B,45,2020-02-12
+C0302,Manufacturing,LATAM,C,30,2024-07-23
+C0303,Energy,APAC,,45,2022-05-25
+C0304,Logistics,LATAM,A,45,2015-02-28
+C0305,Manufacturing,APAC,A,45,2018-08-19
+C0306,Retail,APAC,B,30,2017-10-11
+C0307,Logistics,North America,B,30,2020-08-18
+C0308,Retail,APAC,B,30,2017-07-18
+C0309,Manufacturing,EMEA,B,30,2024-04-04
+C0310,Logistics,,C,30,2017-11-13
+C0311,Technology,EMEA,C,30,2020-01-01
+C0312,Manufacturing,LATAM,B,45,2016-03-06
+C0313,Retail,LATAM,B,30,2023-09-20
+C0314,Retail,North America,B,60,2023-09-27
+C0315,Logistics,APAC,B,45,2022-08-09
+C0316,Technology,APAC,B,45,2018-05-15
+C0317,Technology,North America,B,30,2015-07-25
+C0318,Energy,North America,C,30,2021-10-24
+C0319,Technology,North America,A,45,2019-02-10
+C0320,Retail,APAC,A,60,2024-06-28
+C0321,Manufacturing,EMEA,A,30,2021-09-10
+C0322,Logistics,LATAM,C,45,2020-02-29
+C0323,Energy,EMEA,B,45,2024-06-15
+C0324,Energy,LATAM,A,45,2022-09-02
+C0325,Retail,EMEA,C,30,2019-05-24
+C0326,Retail,APAC,B,45,2015-03-07
+C0327,Manufacturing,North America,B,30,2015-11-21
+C0328,Manufacturing,EMEA,D,60,2019-04-03
+C0329,Logistics,APAC,,30,2020-05-21
+C0330,Logistics,LATAM,A,30,2015-04-16
+C0331,Healthcare,APAC,B,60,2016-03-18
+C0332,Retail,North America,A,30,2021-10-01
+C0333,Technology,North America,C,30,2022-03-15
+C0334,Healthcare,North America,A,30,2015-04-15
+C0335,Technology,North America,A,30,2019-11-12
+C0336,Energy,EMEA,A,30,2015-10-11
+C0337,Retail,APAC,B,30,2021-12-07
+C0338,Retail,APAC,A,45,2022-12-29
+C0339,Energy,APAC,A,45,2023-05-01
+C0340,Logistics,APAC,C,30,2020-09-24
+C0341,Retail,APAC,B,45,2021-01-10
+C0342,Logistics,North America,B,30,2023-11-18
+C0343,Logistics,North America,A,60,2020-11-13
+C0344,Energy,,B,30,2019-04-11
+C0345,Retail,APAC,B,45,2022-03-25
+C0346,Energy,North America,B,30,2020-08-29
+C0347,Energy,,A,45,2023-01-27
+C0348,Retail,EMEA,C,30,2020-01-11
+C0349,Manufacturing,North America,D,45,2023-04-30
+C0350,Logistics,EMEA,A,30,2015-06-07
+C0351,Manufacturing,APAC,A,60,2015-05-08
+C0352,Retail,EMEA,A,45,2015-12-13
+C0353,Healthcare,North America,B,45,2020-04-30
+C0354,Energy,APAC,A,60,2021-10-17
+C0355,Energy,,C,60,2017-01-26
+C0356,Manufacturing,,C,30,2016-06-29
+C0357,Energy,North America,C,30,2023-03-31
+C0358,Manufacturing,EMEA,B,30,2022-03-11
+C0359,Technology,North America,D,30,2021-03-19
+C0360,Energy,North America,A,45,2019-09-06
+C0361,Energy,APAC,B,60,2019-01-10
+C0362,Retail,North America,B,60,2015-03-13
+C0363,Energy,North America,D,45,2016-10-20
+C0364,Manufacturing,North America,B,45,2023-08-06
+C0365,Logistics,APAC,C,60,2018-04-01
+C0366,Healthcare,APAC,A,60,2021-10-01
+C0367,Retail,LATAM,,30,2021-09-29
+C0368,Manufacturing,,B,45,2017-12-18
+C0369,Technology,EMEA,B,60,2016-12-16
+C0370,Healthcare,North America,D,30,2021-08-17
+C0371,Logistics,EMEA,B,30,2015-11-24
+C0372,Healthcare,LATAM,,60,2019-09-28
+C0373,Healthcare,APAC,B,60,2023-07-06
+C0374,Energy,EMEA,A,60,2021-10-25
+C0375,Manufacturing,North America,B,45,2022-04-28
+C0376,Technology,LATAM,A,30,2015-10-19
+C0377,Technology,EMEA,A,30,2016-11-30
+C0378,Healthcare,North America,C,45,2017-08-20
+C0379,Retail,North America,B,45,2017-10-20
+C0380,Manufacturing,North America,B,45,2016-11-10
+C0381,Energy,North America,B,45,2024-04-25
+C0382,Energy,North America,B,30,2016-07-31
+C0383,Retail,EMEA,B,45,2021-10-14
+C0384,Manufacturing,EMEA,D,30,2020-08-15
+C0385,Manufacturing,North America,,30,2020-11-06
+C0386,Manufacturing,EMEA,B,30,2017-01-21
+C0387,Technology,LATAM,B,30,2017-12-12
+C0388,Energy,APAC,B,60,2020-10-23
+C0389,Manufacturing,EMEA,B,30,2017-11-12
+C0390,Technology,North America,B,30,2021-08-26
+C0391,Retail,APAC,C,45,2015-05-19
+C0392,Healthcare,North America,B,45,2015-09-12
+C0393,Logistics,North America,B,30,2021-12-24
+C0394,Technology,LATAM,B,30,2020-11-28
+C0395,Energy,EMEA,B,30,2015-06-01
+C0396,Manufacturing,APAC,A,45,2023-08-13
+C0397,Retail,EMEA,A,30,2015-01-18
+C0398,Retail,EMEA,C,30,2024-02-27
+C0399,Retail,North America,B,30,2021-12-28
+C0400,Energy,North America,A,45,2024-06-20
+C0401,Technology,North America,B,30,2024-02-04
+C0402,Retail,NORTH AMERICA,C,60,2017-12-31
+C0403,Energy,APAC,B,30,2022-04-01
+C0404,Healthcare,North America,C,45,2017-01-08
+C0405,Logistics,EMEA,D,30,2019-07-09
+C0406,Healthcare,APAC,B,30,2017-04-20
+C0407,Manufacturing,APAC,C,30,2019-08-29
+C0408,Energy,EMEA,A,60,2023-05-12
+C0409,Manufacturing,EMEA,D,60,2019-03-07
+C0410,Retail,LATAM,B,30,2015-11-20
+C0411,Retail,EMEA,D,30,2018-02-10
+C0412,Retail,APAC,B,60,2022-07-15
+C0413,Manufacturing,LATAM,A,45,2019-12-31
+C0414,Manufacturing,APAC,A,30,2020-05-14
+C0415,Technology,North America,C,30,2019-02-18
+C0416,Energy,EMEA,B,45,2017-10-21
+C0417,Manufacturing,North America,A,45,2020-09-24
+C0418,Retail,EMEA,C,45,2021-01-24
+C0419,Logistics,LATAM,C,60,2023-08-10
+C0420,Energy,EMEA,B,30,2020-12-02
+C0421,Technology,EMEA,B,30,2024-07-14
+C0422,Technology,North America,A,30,2022-12-03
+C0423,Logistics,LATAM,C,30,2015-10-03
+C0424,Healthcare,North America,B,30,2018-10-04
+C0425,Retail,North America,C,30,2018-09-08
+C0426,Energy,North America,B,30,2015-01-11
+C0427,Technology,North America,B,45,2016-09-24
+C0428,Manufacturing,EMEA,B,30,2022-04-21
+C0429,Technology,EMEA,A,30,2018-05-17
+C0430,Manufacturing,North America,C,45,2016-06-01
+C0431,Technology,North America,B,45,2017-10-03
+C0432,Technology,North America,B,45,2017-08-19
+C0433,Manufacturing,North America,D,60,2016-09-02
+C0434,Healthcare,North America,D,45,2015-12-21
+C0435,Manufacturing,EMEA,C,30,2022-04-28
+C0436,Logistics,North America,A,30,2022-11-25
+C0437,Energy,North America,B,45,2019-10-04
+C0438,Manufacturing,North America,C,30,2020-11-24
+C0439,Healthcare,EMEA,B,30,2023-10-23
+C0440,Energy,,A,30,2023-01-28
+C0441,Retail,North America,C,30,2015-04-25
+C0442,Manufacturing,APAC,B,30,2024-02-18
+C0443,Healthcare,North America,B,30,2015-08-23
+C0444,Logistics,EMEA,D,60,2015-04-04
+C0445,Logistics,EMEA,B,60,2018-11-12
+C0446,Retail,North America,B,30,2022-02-23
+C0447,Energy,EMEA,B,60,2015-10-08
+C0448,Logistics,APAC,B,30,2017-10-22
+C0449,Retail,APAC,A,60,2017-07-08
+C0450,Energy,North America,C,60,2018-10-22
+C0451,Energy,North America,C,30,2024-06-13
+C0452,Healthcare,North America,B,45,2018-03-05
+C0453,Manufacturing,EMEA,B,60,2017-01-01
+C0454,Logistics,EMEA,C,60,2016-03-04
+C0455,Logistics,North America,A,60,2016-11-24
+C0456,Manufacturing,North America,B,45,2016-04-10
+C0457,Logistics,LATAM,B,30,2020-06-30
+C0458,Energy,,C,60,2019-01-11
+C0459,Manufacturing,EMEA,A,45,2019-10-09
+C0460,Technology,APAC,C,45,2022-12-22
+C0461,Manufacturing,North America,B,30,2020-07-24
+C0462,Technology,North America,B,45,2016-06-27
+C0463,Healthcare,North America,,30,2018-08-11
+C0464,Manufacturing,LATAM,B,45,2017-12-30
+C0465,Energy,North America,,30,2022-12-03
+C0466,Manufacturing,North America,A,45,2017-12-10
+C0467,Logistics,North America,A,60,2016-04-30
+C0468,Retail,North America,A,30,2022-01-20
+C0469,Energy,EMEA,B,45,2019-02-08
+C0470,Technology,North America,A,30,2015-12-02
+C0471,Technology,EMEA,D,60,2021-08-11
+C0472,Healthcare,EMEA,B,45,2017-01-06
+C0473,Healthcare,APAC,C,30,2023-04-27
+C0474,Logistics,North America,D,30,2022-12-23
+C0475,Technology,APAC,A,30,2018-07-17
+C0476,Energy,EMEA,,30,2020-04-28
+C0477,Manufacturing,North America,C,60,2020-06-10
+C0478,Logistics,APAC,B,45,2021-04-05
+C0479,Manufacturing,APAC,B,30,2015-08-30
+C0480,Retail,North America,B,60,2018-02-10
+C0481,Technology,LATAM,A,30,2016-08-19
+C0482,Retail,EMEA,,60,2021-09-07
+C0483,Technology,EMEA,D,30,2015-08-30
+C0484,Healthcare,LATAM,D,45,2019-12-15
+C0485,Retail,North America,A,60,2021-12-22
+C0486,Healthcare,APAC,C,30,2024-02-02
+C0487,Logistics,North America,B,45,2017-10-05
+C0488,Technology,APAC,D,60,2015-01-28
+C0489,Logistics,EMEA,A,30,2021-12-08
+C0490,Energy,NORTH AMERICA,D,30,2015-01-06
+C0491,Energy,EMEA,C,45,2015-08-21
+C0492,Technology,North America,A,30,2024-06-28
+C0493,Logistics,North America,A,30,2023-04-07
+C0494,Retail,,C,30,2021-10-12
+C0495,Healthcare,North America,A,45,2023-01-03
+C0496,Manufacturing,North America,B,30,2015-09-21
+C0497,Healthcare,,D,30,2015-11-08
+C0498,Energy,APAC,B,60,2017-11-18
+C0499,Healthcare,APAC,B,45,2015-03-25
+C0500,Manufacturing,APAC,B,60,2023-07-07
+C0501,Logistics,North America,A,30,2015-07-17
+C0502,Energy,APAC,D,60,2020-03-19
+C0503,Energy,EMEA,B,45,2023-03-07
+C0504,Retail,North America,A,30,2022-01-16
+C0505,Healthcare,North America,B,60,2017-04-01
+C0506,Logistics,EMEA,D,30,2019-07-05
+C0507,Retail,North America,A,30,2020-04-02
+C0508,Retail,EMEA,C,30,2022-05-11
+C0509,Retail,LATAM,C,45,2019-01-31
+C0510,Energy,North America,C,30,2017-09-24
+C0511,Technology,,D,30,2022-08-16
+C0512,Energy,LATAM,C,30,2023-06-30
+C0513,Technology,EMEA,D,30,2019-09-08
+C0514,Energy,North America,A,30,2015-04-09
+C0515,Manufacturing,APAC,C,45,2019-10-19
+C0516,Energy,APAC,B,30,2023-07-10
+C0517,Manufacturing,EMEA,B,30,2024-06-23
+C0518,Healthcare,EMEA,C,45,2018-11-04
+C0519,Logistics,North America,D,30,2016-06-09
+C0520,Healthcare,North America,C,45,2020-06-25
+C0521,Manufacturing,EMEA,B,30,2022-12-17
+C0522,Retail,,B,30,2024-01-21
+C0523,Technology,,B,30,2015-07-01
+C0524,Retail,APAC,B,30,2017-10-13
+C0525,Retail,,B,30,2019-07-30
+C0526,Energy,EMEA,A,60,2015-12-10
+C0527,Manufacturing,North America,A,30,2023-06-30
+C0528,Energy,APAC,C,45,2016-01-28
+C0529,Energy,North America,B,45,2021-05-17
+C0530,Logistics,EMEA,D,30,2023-10-21
+C0531,Manufacturing,EMEA,B,45,2021-07-26
+C0532,Manufacturing,North America,,30,2022-04-25
+C0533,Retail,EMEA,A,30,2017-07-10
+C0534,Logistics,APAC,A,30,2022-12-06
+C0535,Manufacturing,EMEA,D,45,2019-01-05
+C0536,Healthcare,APAC,A,60,2015-08-03
+C0537,Manufacturing,LATAM,B,30,2018-07-07
+C0538,Logistics,EMEA,,45,2018-05-09
+C0539,Manufacturing,EMEA,D,45,2019-12-31
+C0540,Technology,North America,A,30,2017-07-15
+C0541,Manufacturing,APAC,A,45,2019-06-06
+C0542,Retail,EMEA,A,45,2019-02-06
+C0543,Retail,EMEA,,60,2018-02-18
+C0544,Technology,North America,A,60,2021-09-02
+C0545,Manufacturing,APAC,B,30,2017-12-05
+C0546,Healthcare,North America,D,30,2022-05-04
+C0547,Logistics,EMEA,B,45,2017-05-27
+C0548,Logistics,North America,B,30,2023-04-16
+C0549,Technology,LATAM,A,30,2018-07-01
+C0550,Technology,North America,,60,2015-05-23
+C0551,Healthcare,North America,B,30,2016-06-08
+C0552,Technology,APAC,C,30,2022-09-22
+C0553,Retail,LATAM,D,60,2023-05-11
+C0554,Energy,North America,B,30,2017-01-11
+C0555,Logistics,EMEA,A,30,2020-10-08
+C0556,Technology,APAC,A,60,2020-07-03
+C0557,Energy,APAC,B,30,2016-04-13
+C0558,Technology,North America,D,30,2019-05-01
+C0559,Energy,EMEA,B,30,2021-08-25
+C0560,Logistics,APAC,C,60,2024-04-07
+C0561,Manufacturing,APAC,,30,2023-02-14
+C0562,Healthcare,APAC,A,45,2015-12-09
+C0563,Retail,EMEA,B,30,2017-04-11
+C0564,Energy,North America,C,30,2019-03-09
+C0565,Retail,LATAM,C,60,2016-06-11
+C0566,Retail,APAC,B,45,2020-06-20
+C0567,Retail,APAC,A,60,2015-01-31
+C0568,Logistics,North America,C,30,2016-02-02
+C0569,Logistics,North America,A,45,2015-06-15
+C0570,Energy,APAC,D,60,2017-10-31
+C0571,Healthcare,North America,A,30,2022-04-21
+C0572,Retail,LATAM,A,30,2016-09-12
+C0573,Manufacturing,North America,B,60,2024-06-17
+C0574,Manufacturing,APAC,B,30,2017-08-01
+C0575,Healthcare,APAC,B,45,2015-06-07
+C0576,Energy,North America,B,60,2018-03-20
+C0577,Logistics,North America,D,30,2022-03-03
+C0578,Energy,EMEA,B,30,2016-01-09
+C0579,Manufacturing,EMEA,B,30,2015-09-09
+C0580,Manufacturing,EMEA,B,30,2023-02-20
+C0581,Energy,EMEA,A,30,2020-09-03
+C0582,Manufacturing,LATAM,B,45,2018-04-16
+C0583,Manufacturing,EMEA,A,30,2022-03-31
+C0584,Healthcare,North America,B,45,2023-02-03
+C0585,Energy,North America,A,30,2018-06-11
+C0586,Technology,North America,D,30,2020-05-18
+C0587,Manufacturing,North America,B,30,2015-02-08
+C0588,Energy,,C,45,2017-12-07
+C0589,Energy,EMEA,B,30,2020-09-14
+C0590,Technology,North America,A,30,2016-11-20
+C0591,Energy,LATAM,C,60,2024-07-01
+C0592,Retail,North America,B,45,2024-04-22
+C0593,Energy,North America,C,30,2017-06-20
+C0594,Retail,APAC,B,60,2018-10-19
+C0595,Technology,APAC,B,30,2016-10-25
+C0596,Logistics,,,30,2019-10-30
+C0597,Technology,North America,B,30,2016-03-09
+C0598,Logistics,North America,B,30,2018-09-30
+C0599,Logistics,EMEA,,30,2020-04-27
